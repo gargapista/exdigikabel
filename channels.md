@@ -17,7 +17,7 @@ X = scrambled, ? = could not be checked
 | Arena4 HD |  | 402 | ONE |
 | ATV Extra HD |  | 402 | ONE |
 | ATV HD |  | 346 | ONE |
-| AXN |  | 330 | ONE |
+| AXN | ? | 330 | ONE |
 | AXN Crime |  | 330 | ONE |
 | AXN HD |  | 330 | ONE |
 | Baby TV | X | 434 | ONE |
@@ -26,12 +26,12 @@ X = scrambled, ? = could not be checked
 | BBC News | X | 426 | ONE |
 | Canal+ Action HD | X | 402 | ONE |
 | Cartoon Network |  | 362 | ONE |
-| Cartoonito | ? | 362 | ONE |
+| Cartoonito |  | 362 | ONE |
 | CCTV4 |  | 338 | ONE |
 | Cinemax 2 HD |  | 386 | ONE |
 | Cinemax HD |  | 378 | ONE |
 | CNN |  | 370 | ONE |
-| Cool TV HD | ? | 354 | ONE |
+| Cool TV HD |  | 354 | ONE |
 | Da Vinci |  | 330 | ONE |
 | Dikh TV HD |  | 338 | ONE |
 | Discovery Channel |  | 354 | ONE |
@@ -47,14 +47,14 @@ X = scrambled, ? = could not be checked
 | EroXXX | X | 434 | ONE |
 | Euronews HD | X | 426 | ONE |
 | Eurosport 2 HD |  | 322 | ONE |
-| Eurosport HD |  | 322 | ONE |
+| Eurosport HD | ? | 322 | ONE |
 | EWTN |  | 354 | ONE |
-| Fashion TV | ? | 426 | ONE |
+| Fashion TV | X | 426 | ONE |
 | FEM3 |  | 338 | ONE |
-| FightBox | X | 426 | ONE |
+| FightBox | ? | 426 | ONE |
 | Film Café HD |  | 370 | ONE |
 | Film Mánia HD |  | 338 | ONE |
-| Film+ HD |  | 354 | ONE |
+| Film+ HD | ? | 354 | ONE |
 | Film4 |  | 338 | ONE |
 | Film4 HD | X | 338 | ONE |
 | FILMBOX+ comedy | X | 386 | ONE |
@@ -135,14 +135,14 @@ X = scrambled, ? = could not be checked
 | Spektrum Home |  | 370 | ONE |
 | Spektrum Home HD |  | 370 | ONE |
 | Sport 1 HD |  | 418 | ONE |
-| Sport 2 HD | ? | 418 | ONE |
+| Sport 2 HD |  | 418 | ONE |
 | Spíler1 TV HD |  | 346 | ONE |
 | Spíler2 TV HD |  | 346 | ONE |
 | Story4 |  | 346 | ONE |
 | Story4 HD |  | 426 | ONE |
 | Super TV2 HD |  | 330 | ONE |
 | SuperONE HD | X | 386 | ONE |
-| The Fishing &amp; Hunting HD |  | 362 | ONE |
+| The Fishing &amp; Hunting HD | ? | 362 | ONE |
 | TLC |  | 354 | ONE |
 | Tompa TV |  | 410 | ONE |
 | Travel HD |  | 418 | ONE |
