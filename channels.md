@@ -1,6 +1,6 @@
 # DVB-C csatornalista (optika)
 
-A lista utoljára módosult: 2026.12.29. 21:24
+A lista utoljára módosult: 2026.12.29. 22:01
 
 155 TV- és 3 rádiócsatorna, ebből 33 kódolt.
 
