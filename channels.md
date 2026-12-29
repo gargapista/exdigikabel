@@ -1,8 +1,8 @@
-# Kábelhálózati csatornalista
+# DVB-C csatornalista (optika)
 
-A lista utoljára módosult: 2026. 12. 29.
+A lista utoljára módosult: 2026.12.29. 21:24
 
-156 TV- és 3 rádiócsatorna, ebből 33 kódolt.
+155 TV- és 3 rádiócsatorna, ebből 33 kódolt.
 
 X = kódolt, ? = nem sikerült ellenőrizni
 
@@ -84,7 +84,6 @@ X = kódolt, ? = nem sikerült ellenőrizni
 | Jazz TV |  | 402 | ONE |
 | JimJam |  | 370 | ONE |
 | Jocky TV |  | 346 | ONE |
-| Kamera |  | 314 | EDISION |
 | Kölyök Klub HD |  | 378 | ONE |
 | Life TV HD |  | 346 | ONE |
 | M1 HD |  | 314 | ONE |
