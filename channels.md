@@ -1,14 +1,14 @@
-# Cable channels
+# Kábelhálózati csatornalista
 
-List last changed: 2026-12-29
+A lista utoljára módosult: 2026. 12. 29.
 
-156 TV and 3 radio channels, 32 of them scrambled.
+156 TV- és 3 rádiócsatorna, ebből 33 kódolt.
 
-X = scrambled, ? = could not be checked
+X = kódolt, ? = nem sikerült ellenőrizni
 
 ## TV
 
-| Channel | Scrambled | MHz | Provider |
+| Csatorna | Kódolt | MHz | Szolgáltató |
 |---|:---:|---:|---|
 | Al Jazeera | X | 426 | ONE |
 | AMC HD |  | 362 | ONE |
@@ -17,7 +17,7 @@ X = scrambled, ? = could not be checked
 | Arena4 HD |  | 402 | ONE |
 | ATV Extra HD |  | 402 | ONE |
 | ATV HD |  | 346 | ONE |
-| AXN | ? | 330 | ONE |
+| AXN |  | 330 | ONE |
 | AXN Crime |  | 330 | ONE |
 | AXN HD |  | 330 | ONE |
 | Baby TV | X | 434 | ONE |
@@ -47,14 +47,14 @@ X = scrambled, ? = could not be checked
 | EroXXX | X | 434 | ONE |
 | Euronews HD | X | 426 | ONE |
 | Eurosport 2 HD |  | 322 | ONE |
-| Eurosport HD | ? | 322 | ONE |
+| Eurosport HD |  | 322 | ONE |
 | EWTN |  | 354 | ONE |
 | Fashion TV | X | 426 | ONE |
 | FEM3 |  | 338 | ONE |
-| FightBox | ? | 426 | ONE |
+| FightBox | X | 426 | ONE |
 | Film Café HD |  | 370 | ONE |
 | Film Mánia HD |  | 338 | ONE |
-| Film+ HD | ? | 354 | ONE |
+| Film+ HD |  | 354 | ONE |
 | Film4 |  | 338 | ONE |
 | Film4 HD | X | 338 | ONE |
 | FILMBOX+ comedy | X | 386 | ONE |
@@ -109,7 +109,7 @@ X = scrambled, ? = could not be checked
 | Nat Geo Wild HD |  | 330 | ONE |
 | Nick Jr. |  | 362 | ONE |
 | Nickelodeon |  | 362 | ONE |
-| Nicktoons | ? | 346 | ONE |
+| Nicktoons |  | 346 | ONE |
 | Nicktoons | X | 426 | ONE |
 | ORF2 | X | 434 | ONE |
 | OzoneTV HD |  | 418 | ONE |
@@ -142,7 +142,7 @@ X = scrambled, ? = could not be checked
 | Story4 HD |  | 426 | ONE |
 | Super TV2 HD |  | 330 | ONE |
 | SuperONE HD | X | 386 | ONE |
-| The Fishing &amp; Hunting HD | ? | 362 | ONE |
+| The Fishing &amp; Hunting HD |  | 362 | ONE |
 | TLC |  | 354 | ONE |
 | Tompa TV |  | 410 | ONE |
 | Travel HD |  | 418 | ONE |
@@ -167,10 +167,10 @@ X = scrambled, ? = could not be checked
 | ZDF | X | 434 | ONE |
 | Zenebutik |  | 338 | ONE |
 
-## Radio
+## Rádió
 
-| Channel | Scrambled | MHz | Provider |
+| Csatorna | Kódolt | MHz | Szolgáltató |
 |---|:---:|---:|---|
-| BARTÓK RÁDIÓ | ? | 314 | ONE |
-| KOSSUTH RÁDIÓ | ? | 314 | ONE |
-| PETŐFI RÁDIÓ | ? | 314 | ONE |
+| BARTÓK RÁDIÓ |  | 314 | ONE |
+| KOSSUTH RÁDIÓ |  | 314 | ONE |
+| PETŐFI RÁDIÓ |  | 314 | ONE |
