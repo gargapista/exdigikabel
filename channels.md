@@ -1,10 +1,10 @@
 # DVB-C csatornalista (optika)
 
-Utolsó ellenőrzés: 2026.12.30. 13:11
+Utolsó ellenőrzés: 2026.12.30. 13:49
 
 A lista utoljára módosult: 2026.12.30. 04:01
 
-155 TV- és 3 rádiócsatorna, ebből 33 kódolt.
+153 TV- és 3 rádiócsatorna, ebből 33 kódolt.
 
 X = kódolt, ? = nem sikerült ellenőrizni
 
@@ -43,8 +43,6 @@ X = kódolt, ? = nem sikerült ellenőrizni
 | duck tv |  | 322 | ONE |
 | DUNA HD |  | 314 | ONE |
 | DUNA W/M4 Sport+ HD |  | 314 | ONE |
-| EKT |  | 322 | IRDETO |
-| EKT |  | 338 | IRDETO |
 | English Club HD | X | 426 | ONE |
 | EroXXX | X | 434 | ONE |
 | Euronews HD | X | 426 | ONE |
