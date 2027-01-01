@@ -1,6 +1,6 @@
 # DVB-C csatornalista (optika)
 
-Utolsó ellenőrzés: 2027.01.01. 03:09
+Utolsó ellenőrzés: 2027.01.01. 04:01
 
 A lista utoljára módosult: 2027.01.01. 03:09
 
