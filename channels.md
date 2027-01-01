@@ -1,10 +1,10 @@
 # DVB-C csatornalista (optika)
 
-Utolsó ellenőrzés: 2026.12.31. 04:01
+Utolsó ellenőrzés: 2027.01.01. 03:09
 
-A lista utoljára módosult: 2026.12.31. 04:01
+A lista utoljára módosult: 2027.01.01. 03:09
 
-146 TV- és 3 rádiócsatorna, ebből 33 kódolt.
+153 TV- és 3 rádiócsatorna, ebből 33 kódolt.
 
 X = kódolt, ? = nem sikerült ellenőrizni
 
@@ -40,11 +40,14 @@ X = kódolt, ? = nem sikerült ellenőrizni
 | Discovery Channel HD |  | 354 | ONE |
 | Disney Channel |  | 370 | ONE |
 | DocuBox | X | 426 | ONE |
+| duck tv |  | 322 | ONE |
 | DUNA HD |  | 314 | ONE |
 | DUNA W/M4 Sport+ HD |  | 314 | ONE |
 | English Club HD | X | 426 | ONE |
 | EroXXX | X | 434 | ONE |
 | Euronews HD | X | 426 | ONE |
+| Eurosport 2 HD |  | 322 | ONE |
+| Eurosport HD |  | 322 | ONE |
 | EWTN |  | 354 | ONE |
 | Fashion TV | X | 426 | ONE |
 | FEM3 |  | 338 | ONE |
@@ -118,8 +121,11 @@ X = kódolt, ? = nem sikerült ellenőrizni
 | Promóció 3 | ? | 434 | ONE |
 | Rai Uno |  | 370 | ONE |
 | RTL Gold |  | 346 | ONE |
+| RTL HD |  | 322 | ONE |
 | RTL HÁROM HD |  | 330 | ONE |
+| RTL KETTŐ HD |  | 322 | ONE |
 | RTL Otthon HD |  | 378 | ONE |
+| SAT1 |  | 322 | ONE |
 | SkyShowtime 1 HD | X | 362 | ONE |
 | SkyShowtime 2 HD | X | 362 | ONE |
 | Sorozat Klub |  | 378 | ONE |
@@ -146,6 +152,7 @@ X = kódolt, ? = nem sikerült ellenőrizni
 | TV2 Séf |  | 346 | ONE |
 | TV4 HD |  | 330 | ONE |
 | TV5 Monde | X | 426 | ONE |
+| TVE |  | 322 | ONE |
 | Viasat Epic Drama HD |  | 402 | ONE |
 | Viasat Explore |  | 370 | ONE |
 | Viasat Explore HD | X | 370 | ONE |
